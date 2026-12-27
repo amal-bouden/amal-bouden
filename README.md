@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ascii-banner.svg" width="100%" alt="Animated ASCII art of my study at night: a moonlit window, plants, a crystal, a crawling turtle, a sleeping cat, a spinning record and a terminal">
+</p>
+
 <h1 align="center">Hi, I'm Amal Bouden</h1>
 
 <p align="center">
