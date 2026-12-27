@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal session on amal-vm: an ASCII portrait of Amal Bouden beside a profile summary. Applied Computer Engineering student at ENISO, treasurer of ENISO CyberGuards, CompTIA Security+ certified, open to internships.">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal session on amal-vm: an ASCII portrait of Amal Bouden beside a profile summary. Applied Computer Engineering student at ENISO, treasurer of ENISO CyberGuards, open to internships.">
 </p>
 
 <h1 align="center">Hi, I'm Amal Bouden</h1>
 
 <p align="center">
   <b>I build secure, intelligent software.</b><br>
-  Applied Computer Engineering student at ENISO, Tunisia · CompTIA Security+ certified · Treasurer of ENISO CyberGuards
+  Applied Computer Engineering student at ENISO, Tunisia · Treasurer of ENISO CyberGuards
 </p>
 
 <p align="center">
