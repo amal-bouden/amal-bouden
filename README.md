@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ascii-banner.svg" width="100%" alt="Animated ASCII art of my study at night: a moonlit window, plants, a crystal, a crawling turtle, a sleeping cat, a spinning record and a terminal">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal session on amal-vm: an ASCII portrait of Amal Bouden beside a profile summary. Applied Computer Engineering student at ENISO, treasurer of ENISO CyberGuards, CompTIA Security+ certified, open to internships.">
 </p>
 
 <h1 align="center">Hi, I'm Amal Bouden</h1>
