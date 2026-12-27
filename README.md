@@ -22,8 +22,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/amal-bouden/eniso-cyberguards"><img src="assets/cyberguards.png" alt="ENISO CyberGuards home page"></a>
-      <h3><a href="https://github.com/amal-bouden/eniso-cyberguards">ENISO CyberGuards</a></h3>
+      <a href="https://eniso-cyberguards.vercel.app"><img src="assets/cyberguards.png" alt="ENISO CyberGuards home page"></a>
+      <h3><a href="https://eniso-cyberguards.vercel.app">ENISO CyberGuards</a></h3>
       <p>Capture-the-flag platform for my school's security club, with live scoreboards and team play.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> · <a href="https://eniso-cyberguards.vercel.app">Live site</a></p>
     </td>
